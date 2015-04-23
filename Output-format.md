@@ -1,5 +1,6 @@
-Description of columns in result files
-      	In the gene prioritization results file there will be one row for each gene in the associated loci. Column descriptions:
+# Description of columns in result files
+
+## In the gene prioritization results file there will be one row for each gene in the associated loci. Column descriptions:
 		Locus
 			The rsID of the associated locus. Merged loci will be referred to by a list of rsIDs.
 		Nr of genes in locus
@@ -21,7 +22,7 @@ Description of columns in result files
 		False discovery rate
 			The estimated false discovery rate of the gene
 
-      	In the <strong>reconstituted gene set enrichment results</strong> file there will be one row for each gene set. Column descriptions:
+## In the <strong>reconstituted gene set enrichment results</strong> file there will be one row for each gene set. Column descriptions:
 		Locus
 			The rsID of the associated locus. Merged loci will be referred to by a list of rsIDs.
 		Original gene set ID
@@ -33,7 +34,7 @@ Description of columns in result files
 		False discovery rate
 			Estimated false discovery rate of the enrichment <em>P</em> value for the reconsituted gene set.
 
-      	In the <strong>tissue/cell type enrichment results</strong> file there will be one row for tissue or cell type annotation. Column descriptions:
+## In the tissue/cell type enrichment results file there will be one row for tissue or cell type annotation. Column descriptions:
 		MeSH term
 			<a href="http://www.nlm.nih.gov/mesh/">Medical Subject Heading </a>term for the tissue or cell type annotation.
 		MeSH first level term
