@@ -20,9 +20,9 @@ In the reconstituted gene set enrichment results file there is one row for each 
 |:-------------:|:-------------:|
 | Original gene set ID | Identifier of the predefined gene set     |
 | Original gene set description |    Description of of the predefined gene set  |
-| Nominal P value |   Nominal enrichment P value of the reconstituted gene set (Null hypothesis: Genes in associated loci do not enrich for the reconstituted gene set)  |
+| Nominal P value |   Nominal enrichment P value of the reconstituted gene set (null hypothesis: Genes in associated loci do not enrich for the reconstituted gene set)  |
 | False discovery rate |   Estimated false discovery rate for the reconstituted gene set   |
-|   Reconstituted gene set Z score gene ...   |  Top genes for the reconstituted gene set, which are within associated loci.  The Z score denotes the strength of association between the given gene and the reconstituted gene set |
+|   Reconstituted gene set Z score gene ...   |  Top genes for the reconstituted gene set overlapping with associated loci.  The Z score denotes the strength of association between the given gene and the reconstituted gene set |
 
 ### Tissue enrichment results
 In the tissue/cell type enrichment results file there is one row for tissue or cell type annotation.
@@ -30,7 +30,9 @@ In the tissue/cell type enrichment results file there is one row for tissue or c
 | Column name   | Description|
 |:-------------:|:-------------:|
 | MeSH term |   (Medical Subject Heading)[http://www.nlm.nih.gov/mesh/] term for the tissue or cell type annotation |
+| Name | Name of the tissue or cell type | 
 | MeSH first level term |  Description of the tissue or cell type annotation   |
 | MeSH second level term |  More general description of the tissue or cell type annotation    |
-| Nominal P value |  Nominal enrichment P value of tissue/cell type annotation (Null hypothesis: Genes in associated are not highly expressed in the given tissue or cell type)  |
-| False discovery rate |   Estimated false discovery rate of the enrichment <em>P</em> value for the tissue or cell type   |
+| Nominal P value |  Nominal enrichment P value of tissue/cell type annotation (null hypothesis: Genes in associated are not highly expressed in the given tissue or cell type)  |
+| False discovery rate |   Estimated false discovery rate for the tissue or cell type   |
+|   Tissue-specific expression Z score gene ...   |  Genes highly expressed in tissue/cell type and overlapping with associated loci.  The Z score denotes the level of tissue specific expression |
