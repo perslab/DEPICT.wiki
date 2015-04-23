@@ -1,6 +1,12 @@
-### Description of columns in result files
+#### Gene prioritization file
+In the gene prioritization results file there will be one row for each gene in the associated loci. Column descriptions:
 
-#### In the gene prioritization results file there will be one row for each gene in the associated loci. Column descriptions:
+| Column name   | Description|
+| ------------- |:-------------:|
+| Locus      | right-aligned |
+| col 2 is      | centered      |
+| zebra stripes | are neat      |
+
 		Locus
 			The rsID of the associated locus. Merged loci will be referred to by a list of rsIDs.
 		Nr of genes in locus
