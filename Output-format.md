@@ -1,5 +1,5 @@
 ### Gene prioritization results
-In the gene prioritization results file there will be one row for each gene in the associated loci. Column descriptions:
+In the gene prioritization results file there will be one row for each gene in the associated loci.
 
 | Column name   | Description|
 | ------------- |:-------------:|
@@ -14,7 +14,7 @@ In the gene prioritization results file there will be one row for each gene in t
 | False discovery rate |   The estimated false discovery rate of the gene  |
 
 ### Gene set enrichment results
-In the reconstituted gene set enrichment results file there will be one row for each gene set. Column descriptions:
+In the reconstituted gene set enrichment results file there will be one row for each gene set.
 
 | Column name   | Description|
 | ------------- |:-------------:|
@@ -24,7 +24,7 @@ In the reconstituted gene set enrichment results file there will be one row for 
 | False discovery rate |   Estimated false discovery rate of the enrichment <em>P</em> value for the reconsituted gene set   |
 
 ### Tissue enrichment results
-In the tissue/cell type enrichment results file there will be one row for tissue or cell type annotation. Column descriptions:
+In the tissue/cell type enrichment results file there will be one row for tissue or cell type annotation.
 
 | Column name   | Description|
 | ------------- |:-------------:|
