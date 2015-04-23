@@ -1,4 +1,4 @@
-### Gene prioritization results
+### Gene prioritization
 In the gene prioritization results file there is one row for each gene in the associated loci.
 
 | Column name   | Description|
@@ -13,7 +13,7 @@ In the gene prioritization results file there is one row for each gene in the as
 |Top cis eQTL SNP (Westra et al. Nature Genetics 2014)  |   SNPs that are eQTLs for the gene in whole blood ([Westra, Nature Genetics 2014](http://www.nature.com/ng/journal/v45/n10/full/ng.2756.html))   |
 | False discovery rate |  The estimated false discovery rate for the gene  |
 
-### Gene set enrichment results
+### Gene set enrichment
 In the reconstituted gene set enrichment results file there is one row for each gene set.
 
 | Column name   | Description|
@@ -24,7 +24,7 @@ In the reconstituted gene set enrichment results file there is one row for each 
 | False discovery rate |   Estimated false discovery rate for the reconstituted gene set   |
 |   Reconstituted gene set Z score gene ...   |  Top genes for the reconstituted gene set overlapping with associated loci.  The Z score denotes the strength of association between the given gene and the reconstituted gene set |
 
-### Tissue enrichment results
+### Tissue enrichment
 In the tissue/cell type enrichment results file there is one row for tissue or cell type annotation.
 
 | Column name   | Description|
