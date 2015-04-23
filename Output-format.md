@@ -1,4 +1,4 @@
-#### Gene prioritization results
+### Gene prioritization results
 In the gene prioritization results file there will be one row for each gene in the associated loci. Column descriptions:
 
 | Column name   | Description|
@@ -13,8 +13,9 @@ In the gene prioritization results file there will be one row for each gene in t
 |Top cis eQTL SNP (Westra et al. Nature Genetics 2014)  |   SNPs that are eQTLs for the gene in whole blood ([Westra et al. Nature Genetics 2014](http://www.nature.com/ng/journal/v45/n10/full/ng.2756.html))   |
 | False discovery rate |   The estimated false discovery rate of the gene  |
 
-#### Gene set enrichment results
+### Gene set enrichment results
 In the reconstituted gene set enrichment results file there will be one row for each gene set. Column descriptions:
+
 | Column name   | Description|
 | ------------- |:-------------:|
 | Original gene set ID |   The rsID of the associated locus. Merged loci will be referred to by a list of rsIDs   |
@@ -22,8 +23,9 @@ In the reconstituted gene set enrichment results file there will be one row for 
 | Nominal <em>P</em> value |   Nominal enrichment <em>P</em>value of the reconsituted gene set (Null hypothesis: Genes in associated loci do not enriched for the reconsituted gene set)  |
 | False discovery rate |   Estimated false discovery rate of the enrichment <em>P</em> value for the reconsituted gene set   |
 
-#### Tissue enrichment results
+### Tissue enrichment results
 In the tissue/cell type enrichment results file there will be one row for tissue or cell type annotation. Column descriptions:
+
 | Column name   | Description|
 | ------------- |:-------------:|
 | MeSH term |   (Medical Subject Heading)[http://www.nlm.nih.gov/mesh/] term for the tissue or cell type annotation |
