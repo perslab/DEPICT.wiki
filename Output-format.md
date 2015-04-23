@@ -2,7 +2,7 @@
 In the gene prioritization results file there will be one row for each gene in the associated loci.
 
 | Column name   | Description|
-| ------------- |:-------------:|
+|:-------------:|:-------------:|
 | Locus      | The rsID of the associated locus. Merged loci will be referred to by a list of rsIDs |
 | Nr of genes in locus |   The number of genes within the associated locus.  |
 | Chromosome and postion |  Chromosome and boundaries of the associated locus (HG19/GRCh37 genome build)    |
@@ -17,7 +17,7 @@ In the gene prioritization results file there will be one row for each gene in t
 In the reconstituted gene set enrichment results file there will be one row for each gene set.
 
 | Column name   | Description|
-| ------------- |:-------------:|
+|:-------------:|:-------------:|
 | Original gene set ID |   The rsID of the associated locus. Merged loci will be referred to by a list of rsIDs   |
 | Original gene set description |    Description of of the predefined gene set  |
 | Nominal <em>P</em> value |   Nominal enrichment <em>P</em>value of the reconsituted gene set (Null hypothesis: Genes in associated loci do not enriched for the reconsituted gene set)  |
@@ -27,7 +27,7 @@ In the reconstituted gene set enrichment results file there will be one row for 
 In the tissue/cell type enrichment results file there will be one row for tissue or cell type annotation.
 
 | Column name   | Description|
-| ------------- |:-------------:|
+|:-------------:|:-------------:|
 | MeSH term |   (Medical Subject Heading)[http://www.nlm.nih.gov/mesh/] term for the tissue or cell type annotation |
 | MeSH first level term |  Description of the tissue or cell type annotation   |
 | MeSH second level term |  More general description of the tissue or cell type annotation    |
