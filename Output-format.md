@@ -3,12 +3,12 @@ In the gene prioritization results file there will be one row for each gene in t
 
 | Column name   | Description|
 | ------------- |:-------------:|
-| Locus      | right-aligned |
+| Locus      | The rsID of the associated locus. Merged loci will be referred to by a list of rsIDs |
 | col 2 is      | centered      |
 | zebra stripes | are neat      |
 
 		Locus
-			The rsID of the associated locus. Merged loci will be referred to by a list of rsIDs.
+			
 		Nr of genes in locus
 			The number of genes within the associated locus.
 		Chromosome and postion
